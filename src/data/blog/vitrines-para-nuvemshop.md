@@ -1,16 +1,16 @@
 ---
 title: "Vitrines para Nuvemshop: como organizar produtos por intenção de compra"
-description: "Organize vitrines para Nuvemshop com uma proposta clara, seleção de produtos, posição e acompanhamento usando o ShelfFlow."
+description: "Organize vitrines para Nuvemshop com uma proposta clara, seleção de produtos, posição e acompanhamento usando o ShelFlow."
 pubDatetime: 2026-11-16T09:04:00.000Z
 ogImage: "https://cdn.ocoya.com/prod/ai/posts/68707675-3750-4008-9a11-905a0982b385.png"
-author: ShelfFlow
+author: ShelFlow
 tags: ["nuvemshop", "vitrines", "curadoria"]
 draft: false
 featured: false
 timezone: America/Sao_Paulo
 ---
 
-Criar **vitrines para Nuvemshop** é escolher o que merece atenção e em qual contexto. Uma homepage pode apresentar novidades, sugestões para presentear ou uma seleção para determinada ocasião. O ShelfFlow reúne ferramentas para preparar essas vitrines, revisar a exposição e acompanhar seus sinais de desempenho.
+Criar **vitrines para Nuvemshop** é escolher o que merece atenção e em qual contexto. Uma homepage pode apresentar novidades, sugestões para presentear ou uma seleção para determinada ocasião. O ShelFlow reúne ferramentas para preparar essas vitrines, revisar a exposição e acompanhar seus sinais de desempenho.
 
 Mostrar mais produtos não significa necessariamente ajudar a escolher. Cada seleção precisa ter uma função na navegação.
 
@@ -35,11 +35,11 @@ Exemplos ilustrativos:
 
 Uma categoria facilita reunir produtos que já pertencem ao mesmo agrupamento do catálogo. A curadoria manual permite escolher uma composição específica e sua ordem de apresentação.
 
-No ShelfFlow, a origem dos produtos e as opções disponíveis no editor orientam esse trabalho. Decida se você precisa de uma seleção recorrente, ligada a uma categoria, ou de um conjunto escolhido para uma ação particular.
+No ShelFlow, a origem dos produtos e as opções disponíveis no editor orientam esse trabalho. Decida se você precisa de uma seleção recorrente, ligada a uma categoria, ou de um conjunto escolhido para uma ação particular.
 
 Automação não elimina revisão. Um produto pode cumprir uma regra e ainda assim ter pouca disponibilidade para a proposta. Confira a seleção no contexto comercial da loja.
 
-## Como preparar uma vitrine no ShelfFlow
+## Como preparar uma vitrine no ShelFlow
 
 Na área **Vitrines**, inicie uma nova vitrine e escolha a origem dos produtos. Depois revise a categoria ou a seleção, as opções de exibição, o conteúdo e a posição na homepage.
 
@@ -77,7 +77,7 @@ Observe cliques e avanço para o carrinho, além das definições de receita ass
 
 Nem sempre. A Nuvemshop oferece recursos de destaque e configuração de seções que variam conforme o tema. Avalie primeiro o que sua loja já resolve.
 
-### Quando faz sentido avaliar o ShelfFlow?
+### Quando faz sentido avaliar o ShelFlow?
 
 Quando sua rotina pede mais controle sobre seleções, combinações, campanhas e acompanhamento. Liste as tarefas antes de comparar ferramentas.
 
@@ -85,4 +85,4 @@ Quando sua rotina pede mais controle sobre seleções, combinações, campanhas 
 
 A disponibilidade pode afetar a elegibilidade e a composição exibida. Revise seleções que dependem de uma peça essencial e acompanhe os avisos da plataforma.
 
-Para conhecer o ShelfFlow e acompanhar sua abertura para novas lojas, [entre na lista de interesse](https://shelfflow.com.br/use).
+Para conhecer o ShelFlow e instalar na sua loja, [veja a página do ShelFlow](https://shelflow.com.br/).

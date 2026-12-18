@@ -1,9 +1,9 @@
 export const SITE = {
-  website: "https://blog.shelfflow.com.br/",
-  author: "ShelfFlow",
-  profile: "https://shelfflow.com.br/",
+  website: "https://blog.shelflow.com.br/",
+  author: "ShelFlow",
+  profile: "https://shelflow.com.br/",
   desc: "Dicas, tutoriais e estratégias para lojistas Nuvemshop venderem mais com vitrines inteligentes.",
-  title: "ShelfFlow Blog",
+  title: "ShelFlow Blog",
   ogImage:
     "https://cdn.ocoya.com/prod/ai/posts/480dffb4-4194-4833-b4e3-72ad166cfd51.png",
   lightAndDarkMode: true,

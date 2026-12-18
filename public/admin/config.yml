@@ -2,12 +2,12 @@ backend:
   name: github
   repo: wolffness/shelfflow-blog
   branch: main
-  base_url: https://blog.shelfflow.com.br
+  base_url: https://blog.shelflow.com.br
   auth_endpoint: /api/auth
 
-site_url: https://blog.shelfflow.com.br
-display_url: https://blog.shelfflow.com.br
-logo_url: https://shelfflow.com.br/logo.svg
+site_url: https://blog.shelflow.com.br
+display_url: https://blog.shelflow.com.br
+logo_url: https://shelflow.com.br/logo.svg
 
 media_folder: "src/assets/images/uploads"
 public_folder: "/src/assets/images/uploads"
@@ -42,7 +42,7 @@ collections:
           label: "Autor",
           name: "author",
           widget: "string",
-          default: "ShelfFlow",
+          default: "ShelFlow",
         }
       - {
           label: "Imagem destaque",
@@ -83,7 +83,7 @@ collections:
           label: "Autor",
           name: "author",
           widget: "string",
-          default: "ShelfFlow",
+          default: "ShelFlow",
         }
       - { label: "Versão", name: "version", widget: "string", required: false }
       - {

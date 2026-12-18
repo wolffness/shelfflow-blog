@@ -3,9 +3,9 @@ layout: ../layouts/AboutLayout.astro
 title: "Sobre"
 ---
 
-## Sobre o ShelfFlow
+## Sobre o ShelFlow
 
-O **ShelfFlow** é um app para Nuvemshop que transforma a homepage da sua loja em uma vitrine inteligente — colocando os produtos certos na frente dos clientes certos, automaticamente.
+O **ShelFlow** é um app para Nuvemshop que transforma a homepage da sua loja em uma vitrine inteligente — colocando os produtos certos na frente dos clientes certos, automaticamente.
 
 ### O que fazemos
 
@@ -20,7 +20,7 @@ Aqui compartilhamos dicas, tutoriais e estratégias para lojistas Nuvemshop vend
 
 ### Contato
 
-- Email: [contato@shelfflow.com.br](mailto:contato@shelfflow.com.br)
-- Site: [shelfflow.com.br](https://shelfflow.com.br)
+- Email: [contato@shelflow.com.br](mailto:contato@shelflow.com.br)
+- Site: [shelflow.com.br](https://shelflow.com.br)
 
 Um produto [Eikonikos](https://eikonikos.com).

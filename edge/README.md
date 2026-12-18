@@ -1,4 +1,6 @@
-# Área Aprenda do ShelfFlow
+# Área Aprenda do ShelfFlow (arquivado)
+
+> Plano abandonado em 18/12/2026: o blog fica em https://blog.shelflow.com.br. O workflow de ativação só roda manualmente e o middleware agora só redireciona o domínio antigo.
 
 Preparação para servir o blog em `https://shelfflow.com.br/aprenda/`, com artigos em `/aprenda/posts/` e comparações em `/aprenda/compare/`. O Pages continua sendo a origem dos arquivos; o endereço público passa ao domínio principal. O Worker reescreve links, fontes, busca, canonical, RSS e sitemap. Cookies e autorização do aplicativo não são encaminhados à origem pública.
 

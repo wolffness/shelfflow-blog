@@ -1,15 +1,15 @@
 ---
-title: "ShelfFlow vs Compre Junto Funsales: combinações, apresentação e gestão"
-description: "Compare ShelfFlow e Compre Junto Funsales pelas recomendações, variantes, apresentação e rotina comercial da Nuvemshop."
+title: "ShelFlow vs Compre Junto Funsales: combinações, apresentação e gestão"
+description: "Compare ShelFlow e Compre Junto Funsales pelas recomendações, variantes, apresentação e rotina comercial da Nuvemshop."
 pubDatetime: 2026-11-16T09:10:00.000Z
 ogImage: "https://cdn.ocoya.com/prod/ai/posts/e4be819b-8912-42cb-ac8b-3ae858875b24.png"
-author: ShelfFlow
+author: ShelFlow
 tags: ["compare", "compre-junto", "nuvemshop"]
 draft: false
 reviewedOn: 2026-11-14
 ---
 
-Comparar **ShelfFlow e Compre Junto Funsales** exige identificar primeiro qual produto da Funsales está sendo avaliado. O aplicativo Compre Junto e o Kit de Produtos não devem ser tratados como a mesma oferta apenas porque os nomes aparecem associados.
+Comparar **ShelFlow e Compre Junto Funsales** exige identificar primeiro qual produto da Funsales está sendo avaliado. O aplicativo Compre Junto e o Kit de Produtos não devem ser tratados como a mesma oferta apenas porque os nomes aparecem associados.
 
 Esta página considera o **Compre Junto Funsales** e usa documentação consultada em **14/11/2026**. O concorrente não foi instalado nem testado nesta revisão.
 
@@ -31,20 +31,20 @@ Esses pontos documentados devem entrar na avaliação. Não é correto afirmar q
 
 ## Critérios de comparação
 
-| Critério                    | ShelfFlow                                      | Compre Junto Funsales                                     |
+| Critério                    | ShelFlow                                       | Compre Junto Funsales                                     |
 | --------------------------- | ---------------------------------------------- | --------------------------------------------------------- |
 | Recomendações               | Ofertas complementares configuradas no produto | Recomendações vinculadas ao produto principal na listagem |
 | Apresentação                | Avaliar superfícies e composição no editor     | Listagem descreve formatos e personalização               |
 | Variantes e disponibilidade | Conferir seleção e elegibilidade da oferta     | Escolha de variantes documentada                          |
 | Gestão mais ampla           | Vitrines, looks e campanhas no mesmo produto   | Validar o escopo do app contratado e de outros produtos   |
-| Medição                     | Métricas com definições próprias no ShelfFlow  | Equivalência de relatório não confirmada nesta revisão    |
+| Medição                     | Métricas com definições próprias no ShelFlow   | Equivalência de relatório não confirmada nesta revisão    |
 | Preço e requisitos          | Confirmar condições atuais                     | Conferir plano, pacote e requisitos vigentes              |
 
 O estado “não confirmado” indica limite desta pesquisa documental, não comprovação de ausência.
 
-## Quando avaliar o ShelfFlow
+## Quando avaliar o ShelFlow
 
-O ShelfFlow pode fazer sentido quando sua equipe precisa relacionar recomendações com curadoria das vitrines, looks, campanhas e leitura de resultados.
+O ShelFlow pode fazer sentido quando sua equipe precisa relacionar recomendações com curadoria das vitrines, looks, campanhas e leitura de resultados.
 
 Teste o fluxo que acontece com frequência na sua operação. Se ele depende de várias seleções e revisões, observe como a ferramenta permite preparar, conferir e manter o trabalho.
 
@@ -85,8 +85,8 @@ Não devem ser presumidos como o mesmo produto. Confira a solução e o contrato
 
 Não. A ferramenta adequada depende da tarefa que foi validada na sua operação.
 
-### Onde conheço o processo do ShelfFlow?
+### Onde conheço o processo do ShelFlow?
 
-Leia o [guia de compre junto](/posts/compre-junto-nuvemshop/) e [cadastre seu interesse](https://shelfflow.com.br/use).
+Leia o [guia de compre junto](/posts/compre-junto-nuvemshop/) e [conheça o ShelFlow](https://shelflow.com.br/).
 
 **Fonte da alternativa:** [Compre Junto Funsales na Nuvemshop](https://www.nuvemshop.com.br/loja-aplicativos-nuvem/compre-junto-by-funsales). Recursos, pacotes e requisitos devem ser confirmados novamente antes da contratação.

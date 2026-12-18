@@ -1,16 +1,16 @@
 ---
-title: "Compre o look na Nuvemshop: como apresentar as peças de uma composição com o ShelfFlow"
-description: "Veja como organizar fotos, peças, variantes e disponibilidade para criar uma experiência de compre o look na Nuvemshop com o ShelfFlow."
+title: "Compre o look na Nuvemshop: como apresentar as peças de uma composição com o ShelFlow"
+description: "Veja como organizar fotos, peças, variantes e disponibilidade para criar uma experiência de compre o look na Nuvemshop com o ShelFlow."
 pubDatetime: 2026-11-16T09:02:00.000Z
 ogImage: "https://cdn.ocoya.com/prod/ai/posts/14767682-c252-46ea-ad0c-a3e582f18780.png"
-author: ShelfFlow
+author: ShelFlow
 tags: ["nuvemshop", "shop-the-look", "looks"]
 draft: false
 featured: false
 timezone: America/Sao_Paulo
 ---
 
-O **compre o look na Nuvemshop** aproxima a inspiração da escolha dos produtos. Em vez de mostrar uma composição e esperar que a pessoa procure cada peça pelo catálogo, a loja apresenta os itens ligados à imagem. No ShelfFlow, o Shop the Look permite preparar fotos com produtos marcados e revisar sua publicação.
+O **compre o look na Nuvemshop** aproxima a inspiração da escolha dos produtos. Em vez de mostrar uma composição e esperar que a pessoa procure cada peça pelo catálogo, a loja apresenta os itens ligados à imagem. No ShelFlow, o Shop the Look permite preparar fotos com produtos marcados e revisar sua publicação.
 
 A proposta pode servir a moda, acessórios, decoração e outros catálogos em que os produtos fazem sentido em conjunto. O critério é a composição, não o segmento da loja.
 
@@ -32,7 +32,7 @@ Procure equilíbrio entre a peça principal e os complementos. Não acrescente p
 
 Confira também a continuidade da proposta. Se a peça central só tem uma variante pouco procurada disponível, pode ser melhor ajustar a seleção antes de dar destaque a ela.
 
-## Como o ShelfFlow entra no processo
+## Como o ShelFlow entra no processo
 
 O fluxo de Shop the Look reúne a seleção dos produtos, as imagens e a marcação dos pontos de compra. Depois de preparar o material, você revisa título, composição e exposição e publica o look.
 
@@ -82,4 +82,4 @@ Não. Use o rascunho para preparar e conferir o material. Revise os produtos e a
 
 Consulte as condições atuais do produto. Não presuma o acesso a um recurso com base apenas em uma publicação antiga.
 
-Conheça a proposta do ShelfFlow para vitrines, looks e combinações: [cadastre seu interesse](https://shelfflow.com.br/use).
+Conheça a proposta do ShelFlow para vitrines, looks e combinações: [conheça o ShelFlow](https://shelflow.com.br/).

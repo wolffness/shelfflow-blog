@@ -3,14 +3,14 @@ title: "Catálogo de produtos no Facebook: como organizar seleções para campan
 description: "Entenda catálogo, grupo de produtos e conjunto de anúncios e organize a seleção da sua Nuvemshop para campanhas na Meta com o GroupFlow."
 pubDatetime: 2026-11-16T09:01:00.000Z
 ogImage: "https://cdn.ocoya.com/prod/ai/posts/053b25df-68c1-4ece-801d-748365f60875.png"
-author: ShelfFlow
+author: ShelFlow
 tags: ["meta", "groupflow", "catalogo"]
 draft: false
 featured: false
 timezone: America/Sao_Paulo
 ---
 
-Organizar um **catálogo de produtos no Facebook** envolve mais do que enviar os itens da loja para a Meta. A campanha pode precisar de uma seleção específica: uma coleção, uma ocasião ou os produtos de uma página comercial. O GroupFlow, módulo do ShelfFlow, apoia a manutenção desses grupos de produtos.
+Organizar um **catálogo de produtos no Facebook** envolve mais do que enviar os itens da loja para a Meta. A campanha pode precisar de uma seleção específica: uma coleção, uma ocasião ou os produtos de uma página comercial. O GroupFlow, módulo do ShelFlow, apoia a manutenção desses grupos de produtos.
 
 Este roteiro acompanha o caminho entre a seleção da loja e o catálogo. A configuração e a veiculação dos anúncios continuam no ambiente da Meta.
 
@@ -32,7 +32,7 @@ Separar essas três camadas evita conferir uma campanha no lugar errado e conclu
 
 Confira a integração da sua Nuvemshop com o catálogo correto e a presença dos produtos que você pretende usar. Resolva erros de importação, disponibilidade e identificação antes de montar a seleção comercial.
 
-Você também precisa de acesso ao negócio e ao catálogo na Meta, além de uma conexão autorizada no ShelfFlow. As opções de conexão dependem da configuração disponível para sua conta. Use o fluxo apresentado em **Configurações → Integrações** e confira as permissões solicitadas.
+Você também precisa de acesso ao negócio e ao catálogo na Meta, além de uma conexão autorizada no ShelFlow. As opções de conexão dependem da configuração disponível para sua conta. Use o fluxo apresentado em **Configurações → Integrações** e confira as permissões solicitadas.
 
 Não publique tokens em capturas, mensagens de suporte abertas ou arquivos de campanha. Para revogar o acesso, utilize os controles de desconexão da integração.
 
@@ -42,11 +42,11 @@ Escreva uma proposta curta, como “peças para o passeio de fim de semana”. D
 
 O objetivo aqui é conferir coerência comercial. Uma seleção com produtos de necessidades muito diferentes pode não representar o que a divulgação promete, mesmo que a sincronização técnica esteja correta.
 
-## 2. Confira a página e os produtos no ShelfFlow
+## 2. Confira a página e os produtos no ShelFlow
 
 Prepare e publique a página ou seleção que dará origem ao grupo. Verifique os produtos escolhidos e sua disponibilidade.
 
-Na integração documentada do ShelfFlow, páginas publicadas podem manter grupos correspondentes no catálogo. Ao alterar a composição, é necessário conferir a atualização do grupo. Páginas e recursos disponíveis podem variar conforme a configuração da loja.
+Na integração documentada do ShelFlow, páginas publicadas podem manter grupos correspondentes no catálogo. Ao alterar a composição, é necessário conferir a atualização do grupo. Páginas e recursos disponíveis podem variar conforme a configuração da loja.
 
 ## 3. Confira a conexão com o catálogo
 
@@ -81,4 +81,4 @@ A organização reduz uma fonte de desalinhamento operacional. Ela não garante 
 
 A Nuvemshop também explica a [criação de conjuntos de produtos na Meta](https://atendimento.nuvemshop.com.br/pt_BR/personalizacao-e-funcionalidades-do-facebook-e-instagram/como-criar-conjuntos-de-produtos-para-anunciar-no-facebook-meta-ads). Use essa referência para distinguir o recurso do catálogo das configurações de mídia.
 
-Quer acompanhar o GroupFlow e os demais recursos do ShelfFlow? [Entre na lista de interesse](https://shelfflow.com.br/use).
+Quer usar o GroupFlow e os demais recursos do ShelFlow? [Conheça o ShelFlow](https://shelflow.com.br/).

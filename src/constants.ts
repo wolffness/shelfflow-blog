@@ -17,7 +17,7 @@ interface Social {
 export const SOCIALS: Social[] = [
   {
     name: "Mail",
-    href: "mailto:contato@shelfflow.com.br",
+    href: "mailto:contato@shelflow.com.br",
     linkTitle: `Entre em contato com o ${SITE.title}`,
     icon: IconMail,
   },
