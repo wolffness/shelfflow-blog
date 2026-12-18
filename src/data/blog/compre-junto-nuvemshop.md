@@ -1,16 +1,16 @@
 ---
 title: "Compre junto na Nuvemshop: como escolher combinações e acompanhar resultados"
-description: "Aprenda a selecionar produtos complementares, conferir estoque e avaliar o compre junto na Nuvemshop com o ShelfFlow."
+description: "Aprenda a selecionar produtos complementares, conferir estoque e avaliar o compre junto na Nuvemshop com o ShelFlow."
 pubDatetime: 2026-11-16T09:00:00.000Z
 ogImage: "https://cdn.ocoya.com/prod/ai/posts/480dffb4-4194-4833-b4e3-72ad166cfd51.png"
-author: ShelfFlow
+author: ShelFlow
 tags: ["nuvemshop", "compre-junto", "merchandising"]
 draft: false
 featured: true
 timezone: America/Sao_Paulo
 ---
 
-Uma sugestão de **compre junto na Nuvemshop** precisa explicar por que os produtos aparecem lado a lado. Se a combinação faz sentido para a necessidade do cliente, ela pode facilitar a descoberta de itens complementares. O ShelfFlow reúne a criação dessas ofertas e seu acompanhamento na rotina da loja.
+Uma sugestão de **compre junto na Nuvemshop** precisa explicar por que os produtos aparecem lado a lado. Se a combinação faz sentido para a necessidade do cliente, ela pode facilitar a descoberta de itens complementares. O ShelFlow reúne a criação dessas ofertas e seu acompanhamento na rotina da loja.
 
 O ponto de partida é comercial: para qual ocasião, uso ou problema você está montando a seleção? Escolher os itens antes de responder a essa pergunta costuma produzir recomendações que parecem apenas uma lista de estoque.
 
@@ -18,7 +18,7 @@ O ponto de partida é comercial: para qual ocasião, uso ou problema você está
 
 No compre junto, você recomenda produtos complementares. Um look apresenta uma composição visual e ajuda o visitante a encontrar suas peças. Um kit pode representar um conjunto vendido como produto próprio, com regras específicas de preço e estoque.
 
-Esses formatos podem se aproximar na apresentação, mas não são equivalentes na operação. Criar uma recomendação no ShelfFlow não significa criar um novo SKU de kit na Nuvemshop. Antes de configurar, defina se a pessoa poderá escolher itens separadamente ou se você precisa vender um conjunto fechado.
+Esses formatos podem se aproximar na apresentação, mas não são equivalentes na operação. Criar uma recomendação no ShelFlow não significa criar um novo SKU de kit na Nuvemshop. Antes de configurar, defina se a pessoa poderá escolher itens separadamente ou se você precisa vender um conjunto fechado.
 
 | Formato       | O que apresenta                          | O que conferir                            |
 | ------------- | ---------------------------------------- | ----------------------------------------- |
@@ -40,13 +40,13 @@ Use três perguntas:
 
 Não transforme o compre junto em um atalho para destacar qualquer produto parado. Um item com pouco giro só deveria entrar quando também atende à proposta apresentada.
 
-## Como aplicar no ShelfFlow
+## Como aplicar no ShelFlow
 
 Na área **Compre junto**, inicie uma nova oferta, escolha a superfície de exibição e selecione os produtos. Revise composição, textos e as opções de desconto disponíveis no fluxo antes de publicar.
 
 A oferta precisa cumprir os requisitos mostrados no editor, incluindo composição mínima e superfície válida. Produtos indisponíveis podem alterar sua elegibilidade de exibição. Por isso, salvar a oferta e conferir sua aparição na loja fazem parte da mesma tarefa.
 
-A [central de ajuda do ShelfFlow](https://shelfflow.com.br/help/) reúne as instruções operacionais. A disponibilidade de cada recurso depende da configuração e do acesso contratado; confirme essas condições durante o lançamento.
+A [central de ajuda do ShelFlow](https://shelflow.com.br/ajuda/) reúne as instruções operacionais. A disponibilidade de cada recurso depende da configuração e do acesso contratado; confirme essas condições durante o lançamento.
 
 ## O que conferir antes de divulgar
 
@@ -72,6 +72,6 @@ Uma recomendação pode se apoiar na conveniência e na complementaridade. Se us
 
 Não. São necessidades distintas. Se a operação exige um produto único de kit, valide especificamente esse requisito na solução escolhida.
 
-### Onde entra o ShelfFlow?
+### Onde entra o ShelFlow?
 
-O ShelfFlow ajuda a organizar ofertas complementares junto das vitrines, looks e campanhas da sua Nuvemshop. Para acompanhar o produto e as condições de abertura para novas lojas, [cadastre seu interesse](https://shelfflow.com.br/use).
+O ShelFlow ajuda a organizar ofertas complementares junto das vitrines, looks e campanhas da sua Nuvemshop. Para conhecer o produto e instalar na sua loja, [veja a página do ShelFlow](https://shelflow.com.br/).

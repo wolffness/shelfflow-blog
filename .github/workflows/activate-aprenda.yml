@@ -1,10 +1,9 @@
 name: Activate Aprenda on the primary domain
 
+# Desligado em 18/12/2026: o blog ficou em blog.shelflow.com.br e a área
+# /aprenda no domínio principal não será usada. Só roda se acionado à mão.
 on:
   workflow_dispatch:
-  workflow_run:
-    workflows: [Deploy to Cloudflare Pages]
-    types: [completed]
 
 permissions:
   contents: read

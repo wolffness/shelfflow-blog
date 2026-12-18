@@ -1,16 +1,16 @@
 ---
-title: "Como montar e publicar um look no ShelfFlow para sua loja Nuvemshop"
-description: "Prepare a imagem, selecione os produtos, marque os pontos e confira a publicação de um look no ShelfFlow para Nuvemshop."
+title: "Como montar e publicar um look no ShelFlow para sua loja Nuvemshop"
+description: "Prepare a imagem, selecione os produtos, marque os pontos e confira a publicação de um look no ShelFlow para Nuvemshop."
 pubDatetime: 2026-11-16T09:07:00.000Z
 ogImage: "https://cdn.ocoya.com/prod/ai/posts/d9c4d0c7-7f2c-4330-8ee5-c45153e5eff9.png"
-author: ShelfFlow
+author: ShelFlow
 tags: ["tutorial", "shop-the-look", "nuvemshop"]
 draft: false
 featured: false
 timezone: America/Sao_Paulo
 ---
 
-Para **montar um look no ShelfFlow**, você prepara uma composição, relaciona os produtos do catálogo à imagem e revisa a exposição antes de publicar. A tarefa só termina quando a experiência aparece corretamente na loja.
+Para **montar um look no ShelFlow**, você prepara uma composição, relaciona os produtos do catálogo à imagem e revisa a exposição antes de publicar. A tarefa só termina quando a experiência aparece corretamente na loja.
 
 Este roteiro segue o fluxo documentado do produto. Os nomes apresentados na interface podem variar conforme a versão; use a área de looks, também chamada Shop the Look.
 
@@ -72,7 +72,7 @@ Publique explicitamente o look. Depois abra a loja e confirme:
 - A experiência no celular mantém a leitura da composição.
 - Nenhum item essencial está sendo apresentado de maneira incoerente com sua disponibilidade.
 
-Confirme também o estado de publicação no ShelfFlow. Um rascunho salvo não é uma publicação concluída.
+Confirme também o estado de publicação no ShelFlow. Um rascunho salvo não é uma publicação concluída.
 
 ## Problemas que vale investigar
 
@@ -89,4 +89,4 @@ Acompanhe a exploração do look e as métricas disponíveis no produto. Diferen
 
 Se a proposta perder coerência por mudanças no estoque, revise ou pause a composição. A manutenção faz parte do processo, especialmente em coleções com muitas variantes.
 
-Para entender o papel comercial desse formato antes de começar, leia [compre o look na Nuvemshop](/posts/compre-o-look-nuvemshop/). Para conhecer o ShelfFlow e suas condições atuais, [cadastre seu interesse](https://shelfflow.com.br/use).
+Para entender o papel comercial desse formato antes de começar, leia [compre o look na Nuvemshop](/posts/compre-o-look-nuvemshop/). Para conhecer o ShelFlow e instalar na sua loja, [veja a página do ShelFlow](https://shelflow.com.br/).

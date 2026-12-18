@@ -1,16 +1,16 @@
 ---
-title: "Como preparar uma campanha temporária na Nuvemshop com o ShelfFlow"
-description: "Organize seleção, conteúdo, início, término e conferência de uma campanha temporária na Nuvemshop com o ShelfFlow."
+title: "Como preparar uma campanha temporária na Nuvemshop com o ShelFlow"
+description: "Organize seleção, conteúdo, início, término e conferência de uma campanha temporária na Nuvemshop com o ShelFlow."
 pubDatetime: 2026-11-16T09:09:00.000Z
 ogImage: "https://cdn.ocoya.com/prod/ai/posts/cd76a411-8358-4131-b859-65687bca4e11.png"
-author: ShelfFlow
+author: ShelFlow
 tags: ["tutorial", "campanhas", "nuvemshop"]
 draft: false
 featured: false
 timezone: America/Sao_Paulo
 ---
 
-Preparar uma **campanha temporária na Nuvemshop** exige combinar proposta, produtos, conteúdo e horário de exibição. No ShelfFlow, a campanha usa o editor das vitrines com o contexto promocional e pode reunir recursos como banner e período de exposição.
+Preparar uma **campanha temporária na Nuvemshop** exige combinar proposta, produtos, conteúdo e horário de exibição. No ShelFlow, a campanha usa o editor das vitrines com o contexto promocional e pode reunir recursos como banner e período de exposição.
 
 O objetivo deste roteiro é preparar e conferir a operação antes do dia da ação. Agendar uma vitrine não deve ser confundido com publicar um produto novo ou garantir que qualquer regra de preço foi aplicada.
 
@@ -32,7 +32,7 @@ Confira disponibilidade, variantes e coerência com a proposta. Uma campanha com
 
 Para organizar a lógica da composição, consulte o guia de [vitrines para Nuvemshop](/posts/vitrines-para-nuvemshop/).
 
-## 3. Crie a campanha no ShelfFlow
+## 3. Crie a campanha no ShelFlow
 
 Abra **Campanhas** e inicie uma nova campanha. Escolha a origem dos produtos e revise as opções de formato, conteúdo promocional e posição na homepage.
 
@@ -83,4 +83,4 @@ Analise o que foi exibido e explorado, considerando contexto, tráfego e disponi
 
 Guarde os aprendizados que podem orientar outra seleção. Uma campanha pausada ou expirada pode ser revisada, sem que isso signifique que sua configuração foi apagada.
 
-Conheça o ShelfFlow para preparar vitrines, combinações e campanhas com mais controle: [entre na lista de interesse](https://shelfflow.com.br/use).
+Conheça o ShelFlow para preparar vitrines, combinações e campanhas com mais controle: [veja a página do ShelFlow](https://shelflow.com.br/).

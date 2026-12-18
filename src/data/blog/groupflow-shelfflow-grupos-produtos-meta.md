@@ -1,16 +1,16 @@
 ---
 title: "GroupFlow: como conectar a seleção da loja à organização de produtos na Meta"
-description: "Conheça o GroupFlow do ShelfFlow, seus pré-requisitos e o que conferir ao manter grupos de produtos do catálogo da Meta."
+description: "Conheça o GroupFlow do ShelFlow, seus pré-requisitos e o que conferir ao manter grupos de produtos do catálogo da Meta."
 pubDatetime: 2026-11-16T09:06:00.000Z
 ogImage: "https://cdn.ocoya.com/prod/ai/posts/053b25df-68c1-4ece-801d-748365f60875.png"
-author: ShelfFlow
+author: ShelFlow
 tags: ["groupflow", "meta", "catalogo"]
 draft: false
 featured: false
 timezone: America/Sao_Paulo
 ---
 
-O **GroupFlow** é o módulo do ShelfFlow voltado à organização de grupos de produtos na Meta. Sua função é aproximar a seleção comercial preparada na loja dos itens usados pelo catálogo, para que a equipe não dependa apenas de copiar e revisar listas manualmente.
+O **GroupFlow** é o módulo do ShelFlow voltado à organização de grupos de produtos na Meta. Sua função é aproximar a seleção comercial preparada na loja dos itens usados pelo catálogo, para que a equipe não dependa apenas de copiar e revisar listas manualmente.
 
 Ele atua sobre uma parte específica da operação: os produtos que compõem o grupo. Orçamento, público, criativo e veiculação dos anúncios continuam exigindo decisões próprias.
 
@@ -34,13 +34,13 @@ Para acompanhar o procedimento de conferência, veja o [tutorial de catálogo e 
 
 Comece com os produtos da loja importados e um catálogo correto e acessível na Meta. A conta usada na integração precisa ter as permissões necessárias sobre os ativos envolvidos.
 
-No ShelfFlow, confira as opções de conexão disponíveis em **Configurações → Integrações**. Algumas configurações usam autorização com Facebook; outras podem exigir o procedimento de usuário de sistema descrito na ajuda. Siga a opção efetivamente apresentada para sua conta.
+No ShelFlow, confira as opções de conexão disponíveis em **Configurações → Integrações**. Algumas configurações usam autorização com Facebook; outras podem exigir o procedimento de usuário de sistema descrito na ajuda. Siga a opção efetivamente apresentada para sua conta.
 
 A integração guarda credenciais no ambiente do produto. Não é necessário incluir tokens na página da loja ou no material de divulgação.
 
 ## Da seleção publicada ao grupo
 
-A integração documentada do ShelfFlow associa páginas publicadas a grupos no catálogo. O objetivo é manter a composição coerente com os produtos da página e com os critérios de disponibilidade usados pelo fluxo.
+A integração documentada do ShelFlow associa páginas publicadas a grupos no catálogo. O objetivo é manter a composição coerente com os produtos da página e com os critérios de disponibilidade usados pelo fluxo.
 
 Depois de publicar ou alterar uma seleção, confira seu estado de sincronização. Uma solicitação pode entrar na fila antes de aparecer como concluída. O resultado do grupo precisa ser avaliado individualmente.
 
@@ -80,4 +80,4 @@ Conectado informa acesso à integração. Confira o processamento e o resultado 
 
 Não. Organização e coerência ajudam a operação, mas não estabelecem sozinhas o resultado dos anúncios.
 
-Conheça o GroupFlow junto das vitrines, looks e campanhas do ShelfFlow: [cadastre seu interesse](https://shelfflow.com.br/use).
+Conheça o GroupFlow junto das vitrines, looks e campanhas do ShelFlow: [conheça o ShelFlow](https://shelflow.com.br/).

@@ -1,17 +1,17 @@
 ---
-title: "ShelfFlow vs Compre Junto Pro Huapps: o que comparar para sua Nuvemshop"
-description: "Compare ShelfFlow e Compre Junto Pro Huapps por tarefa: recomendações, kits, apresentação, medição e rotina de gestão."
+title: "ShelFlow vs Compre Junto Pro Huapps: o que comparar para sua Nuvemshop"
+description: "Compare ShelFlow e Compre Junto Pro Huapps por tarefa: recomendações, kits, apresentação, medição e rotina de gestão."
 pubDatetime: 2026-11-16T09:03:00.000Z
 ogImage: "https://cdn.ocoya.com/prod/ai/posts/ff0dc2a1-dd59-4adb-83ea-1b646ec7a1df.png"
-author: ShelfFlow
+author: ShelFlow
 tags: ["compare", "compre-junto", "nuvemshop"]
 draft: false
 reviewedOn: 2026-11-14
 ---
 
-Escolher entre **ShelfFlow e Compre Junto Pro Huapps** começa por definir a tarefa. Recomendar itens complementares, criar um kit com produto próprio e organizar a apresentação comercial da loja são necessidades que podem exigir fluxos diferentes.
+Escolher entre **ShelFlow e Compre Junto Pro Huapps** começa por definir a tarefa. Recomendar itens complementares, criar um kit com produto próprio e organizar a apresentação comercial da loja são necessidades que podem exigir fluxos diferentes.
 
-Esta comparação usa a documentação do ShelfFlow e a listagem oficial do Compre Junto Pro Huapps consultadas em **14/11/2026**. É uma leitura documental: o aplicativo concorrente não foi instalado ou testado nesta revisão.
+Esta comparação usa a documentação do ShelFlow e a listagem oficial do Compre Junto Pro Huapps consultadas em **14/11/2026**. É uma leitura documental: o aplicativo concorrente não foi instalado ou testado nesta revisão.
 
 Para definir a necessidade antes de comparar aplicativos, consulte o [guia de compre junto na Nuvemshop](/posts/compre-junto-nuvemshop/). Se a prioridade for uma composição visual, veja o [guia de compre o look](/posts/compre-o-look-nuvemshop/).
 
@@ -21,11 +21,11 @@ Uma oferta de compre junto apresenta itens complementares. Um kit com SKU própr
 
 A listagem da Huapps informa um formato de kit que cria SKU e um formato de recomendações complementares. Ela também descreve descontos, sincronização de estoque e diferentes locais de oferta.
 
-No ShelfFlow, o fluxo considerado aqui é o de ofertas complementares, integrado à organização de vitrines, looks e campanhas. Não presuma criação de SKU de kit a partir dessa descrição.
+No ShelFlow, o fluxo considerado aqui é o de ofertas complementares, integrado à organização de vitrines, looks e campanhas. Não presuma criação de SKU de kit a partir dessa descrição.
 
 ## Comparação por tarefa
 
-| Critério               | ShelfFlow                                                     | Compre Junto Pro Huapps                                 |
+| Critério               | ShelFlow                                                      | Compre Junto Pro Huapps                                 |
 | ---------------------- | ------------------------------------------------------------- | ------------------------------------------------------- |
 | Oferta complementar    | Fluxo de Compre junto com produtos e superfície de exibição   | Recomendações vinculadas a produtos, segundo a listagem |
 | Kit com SKU próprio    | Não confirmado como equivalente ao fluxo de oferta descrito   | Criação de SKU de kit documentada                       |
@@ -36,9 +36,9 @@ No ShelfFlow, o fluxo considerado aqui é o de ofertas complementares, integrado
 
 “Não confirmado” significa falta de evidência suficiente nesta revisão, e não ausência do recurso.
 
-## Quando avaliar o ShelfFlow
+## Quando avaliar o ShelFlow
 
-O ShelfFlow merece entrar na seleção quando sua operação quer aproximar a curadoria das vitrines, as composições, as ofertas complementares e o acompanhamento dos resultados.
+O ShelFlow merece entrar na seleção quando sua operação quer aproximar a curadoria das vitrines, as composições, as ofertas complementares e o acompanhamento dos resultados.
 
 Faça um teste da tarefa que mais consome tempo: preparar uma seleção, revisar sua disponibilidade, publicar e conferir seu desempenho. A vantagem relevante depende da rotina que você precisa resolver.
 
@@ -66,7 +66,7 @@ Não transforme a comparação em uma contagem de funções. Um recurso só reso
 
 ## Preço e custo total
 
-Não há uma tabela de economia presumida nesta página. Considere condições atuais, recursos contratados, tempo de configuração e manutenção. Os planos reais do ShelfFlow devem ser confirmados no lançamento.
+Não há uma tabela de economia presumida nesta página. Considere condições atuais, recursos contratados, tempo de configuração e manutenção. Os planos reais do ShelFlow devem ser confirmados no lançamento.
 
 ## Perguntas frequentes
 
@@ -78,8 +78,8 @@ Não. A decisão depende da tarefa, dos requisitos e do fluxo validado na sua op
 
 Não. Especifique se precisa de um produto próprio de kit ou de uma recomendação de itens complementares.
 
-### Onde começo no ShelfFlow?
+### Onde começo no ShelFlow?
 
-Leia o [guia de compre junto na Nuvemshop](/posts/compre-junto-nuvemshop/) e [cadastre seu interesse](https://shelfflow.com.br/use) para acompanhar o produto.
+Leia o [guia de compre junto na Nuvemshop](/posts/compre-junto-nuvemshop/) e [conheça o ShelFlow](https://shelflow.com.br/).
 
 **Fonte da alternativa:** [Compre Junto Pro Huapps na Nuvemshop](https://www.nuvemshop.com.br/loja-aplicativos-nuvem/compre-junto-pro-huapps). Recursos e condições podem mudar; confira a documentação e faça sua validação antes de contratar.
